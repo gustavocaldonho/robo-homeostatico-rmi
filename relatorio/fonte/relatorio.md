@@ -26,17 +26,12 @@ header-includes: |
 \vspace{3.2cm}
 {\large\bfseries Integrantes\par}
 \vspace{0.4cm}
-\begin{tabular}{l l}
-\toprule
-\textbf{Nome} & \textbf{RA} \\
-\midrule
-Gabriel Mallaguetti & %%RA_GABRIEL%% \\
-Gustavo Caldonho & %%RA_GUSTAVO%% \\
-Jefferson Silva & %%RA_JEFFERSON%% \\
-Júlio César & %%RA_JULIO%% \\
-Kaic Magalhães & %%RA_KAIC%% \\
-\bottomrule
-\end{tabular}
+{\large
+Gabriel Mallaguetti\\[0.25em]
+Gustavo Caldonho\\[0.25em]
+Jefferson Silva\\[0.25em]
+Júlio César\\[0.25em]
+Kaic Magalhães\par}
 \vfill
 {\large Novembro de 2026\par}
 \end{titlepage}
