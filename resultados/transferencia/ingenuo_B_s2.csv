@@ -1,0 +1,11 @@
+ambiente,condicao,semente,episodio,passos,colisoes,cobertura_pct,celulas_visitadas,celulas_livres,pedras_recolhidas,pedras_total,revisitas,energia_final,integridade_final,motivo_termino,decisoes_deliberadas,passos_medo,passos_angustia,passos_alegria,passos_tedio,passos_calma
+B,ingenuo,2,1,247,86,100.00,29,29,5,5,128,13,8,EXPLORACAO_CONCLUIDA,0,245,0,0,0,2
+B,ingenuo,2,2,101,9,100.00,29,29,5,5,59,44,33,EXPLORACAO_CONCLUIDA,7,71,0,1,11,18
+B,ingenuo,2,3,115,9,100.00,29,29,5,5,73,15,75,EXPLORACAO_CONCLUIDA,5,68,8,3,9,27
+B,ingenuo,2,4,64,8,100.00,29,29,5,5,23,74,87,EXPLORACAO_CONCLUIDA,6,50,0,1,13,0
+B,ingenuo,2,5,51,3,100.00,29,29,5,5,15,92,100,EXPLORACAO_CONCLUIDA,2,3,0,7,4,37
+B,ingenuo,2,6,62,4,100.00,29,29,5,5,25,82,58,EXPLORACAO_CONCLUIDA,4,8,0,7,7,40
+B,ingenuo,2,7,66,4,100.00,29,29,5,5,29,66,100,EXPLORACAO_CONCLUIDA,13,7,0,7,21,31
+B,ingenuo,2,8,51,1,100.00,29,29,5,5,17,100,100,EXPLORACAO_CONCLUIDA,7,1,0,4,12,34
+B,ingenuo,2,9,66,3,100.00,29,29,5,5,30,65,92,EXPLORACAO_CONCLUIDA,12,3,0,6,18,39
+B,ingenuo,2,10,53,1,100.00,29,29,5,5,19,87,100,EXPLORACAO_CONCLUIDA,4,1,0,5,7,40

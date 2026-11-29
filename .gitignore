@@ -1,0 +1,10 @@
+# Saídas de compilação
+bin/
+build/
+dist/
+nbproject/private/
+# Dados gerados em tempo de execução
+dados/memoria-demo/
+resultados/demo/
+*.class
+_to_delete/

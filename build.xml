@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Projeto Ant do NetBeans. A compilação também funciona sem o NetBeans:
+     javac -encoding UTF-8 -d bin $(find src -name '*.java') -->
+<project name="RoboHomeostaticoRMI" default="default" basedir=".">
+    <description>Robô homeostático distribuído com Java RMI.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>

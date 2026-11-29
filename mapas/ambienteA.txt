@@ -1,0 +1,8 @@
+// Ambiente A (treino) - 6x6
+// R = posição inicial (voltado ao NORTE)  # = obstáculo  P = pedra  . = livre
+R . . # . .
+. # . P . #
+. . . # . .
+P # . . . P
+. . # . # P
+. P . . . .

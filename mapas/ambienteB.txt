@@ -1,0 +1,8 @@
+// Ambiente B (teste de generalização) - 6x6
+// R = posição inicial (voltado ao NORTE)  # = obstáculo  P = pedra  . = livre
+. P . . # .
+. # . P . .
+. . # . # .
+# . . . P .
+. P # . . #
+. . . P . R

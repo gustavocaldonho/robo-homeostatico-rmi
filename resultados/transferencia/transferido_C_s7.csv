@@ -1,0 +1,11 @@
+ambiente,condicao,semente,episodio,passos,colisoes,cobertura_pct,celulas_visitadas,celulas_livres,pedras_recolhidas,pedras_total,revisitas,energia_final,integridade_final,motivo_termino,decisoes_deliberadas,passos_medo,passos_angustia,passos_alegria,passos_tedio,passos_calma
+C,transferido,7,1,63,4,100.00,28,28,5,5,27,79,55,EXPLORACAO_CONCLUIDA,7,15,0,6,12,30
+C,transferido,7,2,64,6,100.00,28,28,5,5,26,74,64,EXPLORACAO_CONCLUIDA,7,11,0,7,13,33
+C,transferido,7,3,80,2,100.00,28,28,5,5,46,66,97,EXPLORACAO_CONCLUIDA,14,2,0,11,29,38
+C,transferido,7,4,58,0,100.00,28,28,5,5,26,79,100,EXPLORACAO_CONCLUIDA,8,0,0,6,13,39
+C,transferido,7,5,49,2,100.00,28,28,5,5,15,95,66,EXPLORACAO_CONCLUIDA,0,5,0,4,1,39
+C,transferido,7,6,58,1,100.00,28,28,5,5,25,82,100,EXPLORACAO_CONCLUIDA,7,1,0,6,11,40
+C,transferido,7,7,73,3,100.00,28,28,5,5,38,71,89,EXPLORACAO_CONCLUIDA,14,3,0,10,19,41
+C,transferido,7,8,72,4,100.00,28,28,5,5,36,78,93,EXPLORACAO_CONCLUIDA,11,9,0,11,19,33
+C,transferido,7,9,72,2,100.00,28,28,5,5,38,88,100,EXPLORACAO_CONCLUIDA,13,2,0,10,24,36
+C,transferido,7,10,71,4,100.00,28,28,5,5,35,74,83,EXPLORACAO_CONCLUIDA,13,6,0,13,20,32

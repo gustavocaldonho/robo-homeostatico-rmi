@@ -1,0 +1,32 @@
+\usepackage{graphicx}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{DejaVu Sans}
+\setmonofont[Scale=0.82]{DejaVu Sans Mono}
+\usepackage{xcolor}
+\definecolor{azul}{HTML}{1757AC}
+\definecolor{fundo}{HTML}{F4F6F9}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{azul}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.4em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray}Robô Homeostático Distribuído com Java RMI}
+\fancyhead[R]{\small\color{gray}Sistemas Distribuídos}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\usepackage{float}
+\floatplacement{figure}{H}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\parskip}{0.45em}
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,commandchars=\\\{\},fontsize=\small}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
