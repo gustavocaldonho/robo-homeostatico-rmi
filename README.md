@@ -137,4 +137,3 @@ python video/gerar_video.py --render-only
 
 O script localiza a raiz do projeto automaticamente; se você estiver em outra pasta,
 também pode chamá-lo pelo caminho completo.
-
