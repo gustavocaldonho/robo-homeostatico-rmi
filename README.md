@@ -27,6 +27,7 @@ quatro processos (quatro JVMs) que se comunicam somente por Java RMI.
 | `mapas`             | `ambienteA.txt` (treino), `ambienteB.txt` e `ambienteC.txt` (generalização) |
 | `resultados`        | CSVs dos experimentos, tabelas de marcadores e logs dos monitores |
 | `relatorio`         | Relatório em PDF e figuras |
+| `video`             | Script e arquivos da animação comparativa dos dois robôs |
 
 ## Compilar
 
@@ -111,3 +112,29 @@ java -cp bin execucao.Experimentos  # protocolo completo (cerca de 1 minuto)
 Os CSVs ficam em `resultados/treino` e `resultados/transferencia`. Passos, colisões,
 células visitadas e pedras vêm de `encerrarEpisodio` (verdade do servidor); revisitas,
 energia final, emoções e motivo de término vêm do próprio robô.
+
+## Vídeo comparativo dos robôs
+
+A execução normal do projeto (`execucao.Demonstracao` ou `execucao.Experimentos`) **não gera vídeo**.
+Para criar a animação, instale Python 3 e as dependências do script e, na raiz do projeto, execute:
+
+```powershell
+python -m pip install pillow imageio-ffmpeg
+python video/gerar_video.py
+```
+
+O script faz um treino de 5 episódios no ambiente A e executa, no ambiente B, um robô
+sem aprendizado anterior e outro que carrega o treino. Ele captura os movimentos reais
+pelo monitor RMI e gera os arquivos `video/saida/comparacao_robos.mp4` e
+`video/saida/comparacao_robos.gif`. Os CSVs e o log dessa execução ficam na mesma pasta.
+Cada nova execução do script atualiza esses arquivos. A animação dura cerca de 48 segundos.
+
+Para refazer apenas a animação com as trajetórias já capturadas, sem executar os robôs de novo:
+
+```powershell
+python video/gerar_video.py --render-only
+```
+
+O script localiza a raiz do projeto automaticamente; se você estiver em outra pasta,
+também pode chamá-lo pelo caminho completo.
+
