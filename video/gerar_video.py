@@ -1,8 +1,10 @@
 """Grava duas trajetórias reais por RMI e cria uma animação comparativa."""
 
 import csv
+import queue
 import re
 import subprocess
+import threading
 import time
 from pathlib import Path
 
@@ -21,14 +23,38 @@ def font(size, bold=False):
     return ImageFont.truetype(str(path), size) if path.exists() else ImageFont.load_default()
 
 
-def start(procs, cls, *args):
-    p = subprocess.Popen(JAVA + [cls, *args], cwd=ROOT, stdout=subprocess.DEVNULL,
-                         stderr=subprocess.STDOUT)
+def start(procs, cls, *args, ready="registrado", timeout=30):
+    """Inicia um servidor Java e espera ele avisar que está pronto.
+
+    Os servidores imprimem "... registrado ..." quando o objeto já está no RMI
+    Registry. Esperar essa linha (em vez de um tempo fixo) evita o erro
+    "Connection refused" em máquinas onde a JVM demora mais para subir.
+    """
+    p = subprocess.Popen(JAVA + [cls, *args], cwd=ROOT, stdout=subprocess.PIPE,
+                         stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
     procs.append(p)
-    time.sleep(1.2)
-    if p.poll() is not None:
-        raise RuntimeError(f"{cls} terminou antes de ficar pronto")
-    return p
+    lines = queue.Queue()
+
+    def drain():
+        # Continua lendo a saída até o fim, para o processo nunca travar com o buffer cheio.
+        for line in p.stdout:
+            lines.put(line)
+        lines.put(None)
+
+    threading.Thread(target=drain, daemon=True).start()
+    seen = []
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        try:
+            line = lines.get(timeout=0.5)
+        except queue.Empty:
+            continue
+        if line is None:
+            break
+        seen.append(line.rstrip())
+        if ready in line:
+            return p
+    raise RuntimeError(f"{cls} não ficou pronto:\n" + "\n".join(seen[-10:]))
 
 
 def run(cls, *args):

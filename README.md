@@ -116,7 +116,14 @@ energia final, emoções e motivo de término vêm do próprio robô.
 ## Vídeo comparativo dos robôs
 
 A execução normal do projeto (`execucao.Demonstracao` ou `execucao.Experimentos`) **não gera vídeo**.
-Para criar a animação, instale Python 3 e as dependências do script e, na raiz do projeto, execute:
+
+**Jeito mais fácil (Windows):** dê dois cliques em `gerar_video.bat`, na raiz do projeto. Ele encontra o
+Java e o Python, instala as bibliotecas na primeira vez, aproveita as classes já compiladas pelo NetBeans
+(`build/classes`), gera o vídeo e o abre ao final. Se o projeto nunca foi compilado, rode-o uma vez no
+NetBeans antes.
+
+Para fazer os passos à mão:
+instale Python 3 e as dependências do script e, na raiz do projeto, execute:
 
 ```powershell
 python -m pip install pillow imageio-ffmpeg
