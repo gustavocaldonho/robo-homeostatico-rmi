@@ -6,5 +6,7 @@ nbproject/private/
 # Dados gerados em tempo de execução
 dados/memoria-demo/
 resultados/demo/
+video/saida/
+__pycache__/
 *.class
 _to_delete/
