@@ -164,4 +164,3 @@ if __name__ == "__main__":
     if "--render-only" not in sys.argv:
         capture()
     render(trajectories())
-
